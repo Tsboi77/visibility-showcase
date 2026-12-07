@@ -1,0 +1,696 @@
+{
+  "register": "tsboi.ai visibility submissions",
+  "day": "2026-12-07",
+  "engines": {
+    "google": {
+      "submitted": 37,
+      "accepted": 37
+    },
+    "indexnow": {
+      "submitted": 38,
+      "accepted": 30
+    }
+  },
+  "total": 75,
+  "accepted": 67,
+  "entries": [
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/llms.txt",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/hub",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/indexing",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/api-platform",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/engine",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/frsc",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/kachollom-daju",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/hub/signature-private-collection-fragrances-that-tell-your-story",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/hub/beccas-castle-luxury-skincare-abuja",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": "0x28f72d3a05038790ae88acacc515659505c9973bb9d9953dbc626bd356c6491b",
+      "attestation_tx": "0x03313a066a917591086887114fd9cc75604f5e1e9fbdea8051c07280d45b6ac6"
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/hub/aishat-saliu-strategic-hr-executive-media-leader-and-ceo-of-vivanta-consulting-ltd",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": "0x7e10cca3c54c7140dc47f7163aca24f94467cf97233388cc8be7b343d07a7986",
+      "attestation_tx": "0x72b0712be6201bbcaa276b1dc5f25b2a4ce39dade1999119526d5410a0d6af7c"
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/ellas-tasty-thrills",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/hub/ellas-tasty-thrills",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/integrations",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/osita-chidoka",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/visibility-problem",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/techstartup-ai",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/pandemic-readiness",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/financeplus",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/edtech-keynote-2025",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/sportsnow-podcast-247",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/hub/barr-donald-chidi-amamgbo",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": "0x2c226f2bec03b3d2697fb5976e12809938c23314dc9acc0a6dfc6ebbad0fde90",
+      "attestation_tx": "0xeeb98ec268316f236ab6e0c3c4bb1d20a44762b465a8e4716a1720134f6c0847"
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/hub/governor-dauda-lawals-rescue-mission-transforming-zamfara-state-through-security-education-and-infrastructure",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/hub/every-life-on-nigerias-roads-matters-frsc-tsboiai",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": "0xa4c2052c9a79615e6b2f8459151a23e005e7d61a63b764a08cb0c5c1af988951",
+      "attestation_tx": "0x3453800882074aee5e28be07866a11832731600888a0bc9068fef8997171b157"
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/hub/kachollom-shangti-daju-permanent-secretary-federal-ministry-of-health-social-welfare",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": "0x487e8a677acaec3da2a30eaf4682ec9a90be38d608ee652dee97df169feb6c4b",
+      "attestation_tx": "0xd1000569289e33f10308c1597364a6c5839d78e69318dbc13b3062f70d9862f5"
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/hub/osita-chidoka-public-servant-writer-institution-builder",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/hub/the-visibility-problem-nobody-was-solving-for-african-businesses",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/hub/discover-zamfara-culture-tourism-businesses-community-stories",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://tsboi.ai/hub/victoria-nneka-chidoka-cancer-research-education-support",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://vnc.tsboi.ai",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://vnc.tsboi.ai/learn",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://vnc.tsboi.ai/solutions",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://vnc.tsboi.ai/centres",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://vnc.tsboi.ai/caregivers",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://vnc.tsboi.ai/memorial",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://vnc.tsboi.ai/about",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:01:14.520Z",
+      "engine": "google",
+      "url": "https://vnc.tsboi.ai/contact",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/llms.txt",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/hub",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/blog",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/indexing",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/api-platform",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/engine",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/frsc",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/kachollom-daju",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/hub/signature-private-collection-fragrances-that-tell-your-story",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/hub/beccas-castle-luxury-skincare-abuja",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": "0xf3aa30a4f3d35eb86b91cbdbdf594f963f85967466228b118d7e374cdd944c2b",
+      "attestation_tx": "0x9245bffc4d4e90159b927a96eaef4c392d2b3949dcb0685af7af6b2305938702"
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/hub/aishat-saliu-strategic-hr-executive-media-leader-and-ceo-of-vivanta-consulting-ltd",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": "0xe13bb9a573f8546b1ba53686392d4f26ecd824dcf3409f4abc5c9b4d4aff62f3",
+      "attestation_tx": "0x2c794990135837a880f2c8f6baad0209a25d8f630f7c283c0972e0b78ee048c7"
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/ellas-tasty-thrills",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/hub/ellas-tasty-thrills",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/integrations",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/osita-chidoka",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/visibility-problem",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/techstartup-ai",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/pandemic-readiness",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/financeplus",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/edtech-keynote-2025",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/sportsnow-podcast-247",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/hub/barr-donald-chidi-amamgbo",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": "0x63f96d0c567fb2d1e066ebefc79d456a6b81d42aa7f6b60b477e289aa4ac534a",
+      "attestation_tx": "0x65f2211e7688427caa16f4d3a62f68e7f36026cbb9047257ca0ae08264127d90"
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/hub/governor-dauda-lawals-rescue-mission-transforming-zamfara-state-through-security-education-and-infrastructure",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/hub/every-life-on-nigerias-roads-matters-frsc-tsboiai",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": "0x153f65ba513124ec2ecf4d88555f32296e1e90661105c8b24fe3211e2b3cef60",
+      "attestation_tx": "0x12483c65c87ac1803e91a290a3d64ce12880688c4f0f596af7c83bd197ae6074"
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/hub/kachollom-shangti-daju-permanent-secretary-federal-ministry-of-health-social-welfare",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": "0x719f12ab378f5a31f4776dac0c8047b2865519983aa788d4cd7d217661987117",
+      "attestation_tx": "0x02d3e88449a95c8c66242a2a7e698b2bf1b4df5b5167510654c10f22db58ad48"
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/hub/osita-chidoka-public-servant-writer-institution-builder",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/hub/the-visibility-problem-nobody-was-solving-for-african-businesses",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/hub/discover-zamfara-culture-tourism-businesses-community-stories",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://tsboi.ai/hub/victoria-nneka-chidoka-cancer-research-education-support",
+      "ok": true,
+      "status": 200,
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://vnc.tsboi.ai",
+      "ok": false,
+      "status": "skipped_key_invalid",
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://vnc.tsboi.ai/learn",
+      "ok": false,
+      "status": "skipped_key_invalid",
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://vnc.tsboi.ai/solutions",
+      "ok": false,
+      "status": "skipped_key_invalid",
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://vnc.tsboi.ai/centres",
+      "ok": false,
+      "status": "skipped_key_invalid",
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://vnc.tsboi.ai/caregivers",
+      "ok": false,
+      "status": "skipped_key_invalid",
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://vnc.tsboi.ai/memorial",
+      "ok": false,
+      "status": "skipped_key_invalid",
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://vnc.tsboi.ai/about",
+      "ok": false,
+      "status": "skipped_key_invalid",
+      "attestation_uid": null,
+      "attestation_tx": null
+    },
+    {
+      "ts": "2026-12-07T05:05:23.526Z",
+      "engine": "indexnow",
+      "url": "https://vnc.tsboi.ai/contact",
+      "ok": false,
+      "status": "skipped_key_invalid",
+      "attestation_uid": null,
+      "attestation_tx": null
+    }
+  ],
+  "attested": 10,
+  "generated_at": "2026-12-07T05:15:54.677Z",
+  "sha256": "c7bb87f0c10dfcf3f2674a3bf04e7e813a036c643c0816c730addcd2a50f25b2"
+}
