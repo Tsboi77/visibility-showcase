@@ -6,6 +6,7 @@ This is the readable register. The tamper-proof version writes each submission a
 
 | Day | Submissions | Accepted | Files | SHA-256 |
 |---|---|---|---|---|
+| 2026-12-10 | 75 | 67 | [2026-12-10.md](./2026-12-10.md) · [2026-12-10.json](./2026-12-10.json) | `315b877b163dfa6b…` |
 | 2026-12-09 | 75 | 67 | [2026-12-09.md](./2026-12-09.md) · [2026-12-09.json](./2026-12-09.json) | `dd024b21ed142f34…` |
 | 2026-12-08 | 75 | 67 | [2026-12-08.md](./2026-12-08.md) · [2026-12-08.json](./2026-12-08.json) | `ddbad393c6f46b96…` |
 | 2026-12-07 | 75 | 67 | [2026-12-07.md](./2026-12-07.md) · [2026-12-07.json](./2026-12-07.json) | `c7bb87f0c10dfcf3…` |
