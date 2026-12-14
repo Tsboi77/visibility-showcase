@@ -17,5 +17,6 @@ All listings currently made findable through the [tsboi.ai Visibility Engine](ht
 | [Governor Dauda Lawal's Rescue Mission: Transforming Zamfara State Through Security, Education and Infrastructure](./governor-dauda-lawals-rescue-mission-transforming-zamfara-state-through-security.md) | Admin Post | blog | [Live page](https://tsboi.ai) |
 | [Victoria Nneka Chidoka — Cancer Research, Education & Support](./victoria-nneka-chidoka-cancer-research-education-support.md) | Health - Cancer Information & Support | corporate | [Live page](https://tsboi.ai/hub/victoria-nneka-chidoka) |
 | [Discover Zamfara — Culture, Tourism, Businesses & Community Stories](./discover-zamfara-culture-tourism-businesses-community-stories.md) | Regional & Community | corporate | [Live page](https://tsboi.ai/hub/discover-zamfara-culture-tourism-businesses-community-stories) |
+| [BeesMAX Ltd](./beesmax-ltd.md) | Not for Profit & Environment | corporate | [Live page](https://tsboi.ai/hub/beesmax-ltd) |
 
 *New records are added automatically as listings go live.*
