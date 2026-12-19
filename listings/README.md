@@ -19,5 +19,6 @@ All listings currently made findable through the [tsboi.ai Visibility Engine](ht
 | [Discover Zamfara — Culture, Tourism, Businesses & Community Stories](./discover-zamfara-culture-tourism-businesses-community-stories.md) | Regional & Community | corporate | [Live page](https://tsboi.ai/hub/discover-zamfara-culture-tourism-businesses-community-stories) |
 | [BeesMAX Ltd](./beesmax-ltd.md) | Not for Profit & Environment | corporate | [Live page](https://tsboi.ai/hub/beesmax-ltd) |
 | [Chapter Five Consulting](./chapter-five-consulting.md) | Business Consulting | corporate | [Live page](https://tsboi.ai/hub/chapter-five-consulting) |
+| [Yorkshire Sport Foundation](./yorkshire-sport-foundation.md) | local | corporate | [Live page](https://tsboi.ai/hub/yorkshire-sport-foundation) |
 
 *New records are added automatically as listings go live.*
