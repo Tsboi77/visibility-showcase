@@ -20,5 +20,6 @@ All listings currently made findable through the [tsboi.ai Visibility Engine](ht
 | [BeesMAX Ltd](./beesmax-ltd.md) | Not for Profit & Environment | corporate | [Live page](https://tsboi.ai/hub/beesmax-ltd) |
 | [Chapter Five Consulting](./chapter-five-consulting.md) | Business Consulting | corporate | [Live page](https://tsboi.ai/hub/chapter-five-consulting) |
 | [Yorkshire Sport Foundation](./yorkshire-sport-foundation.md) | local | corporate | [Live page](https://tsboi.ai/hub/yorkshire-sport-foundation) |
+| [The Wych Elm](./the-wych-elm.md) | Hospitality & Events | corporate | [Live page](https://tsboi.ai/hub/the-wych-elm) |
 
 *New records are added automatically as listings go live.*
